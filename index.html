@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Bloquinho Hub | Comunidade</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #0b0b0b;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #292929;
+      background: #101010;
+    }
+    .logo { font-size: 23px; font-weight: 900; }
+    .logo span { color: #e32636; }
+    nav { display: flex; gap: 24px; font-size: 14px; color: #ccc; }
+    nav a:hover { color: #e32636; }
+    .hero {
+      text-align: center;
+      padding: 105px 20px 95px;
+      background: radial-gradient(ellipse at top, #421016 0%, #160b0d 42%, #0b0b0b 78%);
+    }
+    .tag {
+      display: inline-block;
+      border: 1px solid #e32636;
+      color: #ff5967;
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 25px;
+    }
+    h1 { font-size: clamp(42px, 8vw, 76px); font-weight: 900; }
+    h1 span { color: #e32636; }
+    .hero p {
+      max-width: 570px;
+      margin: 20px auto 30px;
+      color: #c3c3c3;
+      line-height: 1.7;
+    }
+    .button {
+      display: inline-block;
+      background: #e32636;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 7px;
+      font-weight: bold;
+      transition: .2s;
+    }
+    .button:hover { background: #a31322; transform: translateY(-2px); }
+    section { padding: 75px 8%; }
+    .section-title { font-size: 30px; margin-bottom: 12px; }
+    .section-title span { color: #e32636; }
+    .section-intro { color: #999; margin-bottom: 30px; line-height: 1.6; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #171717;
+      border: 1px solid #292929;
+      border-radius: 12px;
+      padding: 25px;
+      transition: .2s;
+    }
+    .card:hover { border-color: #e32636; transform: translateY(-4px); }
+    .card .symbol { font-size: 30px; margin-bottom: 17px; }
+    .card h3 { margin-bottom: 10px; }
+    .card p { color: #aaa; font-size: 14px; line-height: 1.6; }
+    .card a { display: inline-block; color: #ff5967; margin-top: 18px; font-weight: bold; }
+    .community {
+      text-align: center;
+      background: linear-gradient(120deg, #260b10, #111);
+      border-top: 1px solid #40131a;
+      border-bottom: 1px solid #40131a;
+    }
+    .community p {
+      color: #bbb;
+      max-width: 550px;
+      margin: 15px auto 25px;
+      line-height: 1.7;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: #777;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    footer strong { color: #e32636; }
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; flex-direction: column; gap: 16px; }
+      nav { gap: 15px; font-size: 12px; }
+      section { padding: 55px 6%; }
+      .hero { padding: 80px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BLOQUINHO<span> HUB</span></div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#redes">Redes</a>
+      <a href="#comunidade">Comunidade</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="tag">O UNIVERSO DO BLOQUINHO</div>
+      <h1>BEM-VINDO AO<br><span>BLOQUINHO HUB.</span></h1>
+      <p>
+        Um espaço para acompanhar conteúdos, transmissões,
+        novidades e tudo que acontece na comunidade do Bloquinho TV.
+      </p>
+      <a class="button" href="#redes">EXPLORAR O HUB</a>
+    </section>
+
+    <section id="redes">
+      <h2 class="section-title">Conecte-se com o <span>Bloquinho</span></h2>
+      <p class="section-intro">
+        Encontre os canais e acompanhe os conteúdos.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="symbol">🎮</div>
+          <h3>Twitch</h3>
+          <p>Acompanhe as transmissões ao vivo e participe do chat.</p>
+          <a href="#" target="_blank" rel="noopener">Acessar canal →</a>
+        </article>
+
+        <article class="card">
+          <div class="symbol">🎬</div>
+          <h3>TikTok</h3>
+          <p>Vídeos, cortes e momentos especiais da comunidade.</p>
+          <a href="https://www.tiktok.com/@bloquinhotv" target="_blank" rel="noopener">Acessar perfil →</a>
+        </article>
+
+        <article class="card">
+          <div class="symbol">📸</div>
+          <h3>Instagram</h3>
+          <p>Acompanhe publicações e novidades.</p>
+          <a href="#" target="_blank" rel="noopener">Acessar perfil →</a>
+        </article>
+
+        <article class="card">
+          <div class="symbol">𝕏</div>
+          <h3>X</h3>
+          <p>Confira atualizações e publicações.</p>
+          <a href="#" target="_blank" rel="noopener">Acessar perfil →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="community" id="comunidade">
+      <h2 class="section-title">Mais que conteúdo. <span>Uma comunidade.</span></h2>
+      <p>
+        Um ponto de encontro para quem acompanha as lives,
+        compartilha os melhores momentos e faz parte dessa história.
+      </p>
+      <a class="button" href="#inicio">VOLTAR AO INÍCIO</a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>BLOQUINHO HUB</strong> — Projeto independente feito por fã.</p>
+    <p>Não é um site oficial nem possui vínculo comercial com Bloquinho TV.</p>
+  </footer>
+
+</body>
+</html>
