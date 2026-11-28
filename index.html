@@ -5,183 +5,484 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b0b0b">
-  <title>Bloquinho Hub | Comunidade</title>
+  <meta name="description" content="O portal do Bloquinho TV. Acompanhe transmissões, clipes, vídeos e redes sociais.">
+  <title>Bloquinho Hub | Bloquinho TV</title>
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0b0b0b;
+      --surface: #171717;
+      --surface2: #202020;
+      --red: #e32636;
+      --white: #fff;
+      --muted: #aaa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     html { scroll-behavior: smooth; }
+
     body {
-      background: #0b0b0b;
-      color: #fff;
+      background: var(--bg);
+      color: var(--white);
       font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
     }
-    a { color: inherit; text-decoration: none; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 22px 8%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(11,11,11,.96);
       border-bottom: 1px solid #292929;
-      background: #101010;
+      backdrop-filter: blur(12px);
     }
-    .logo { font-size: 23px; font-weight: 900; }
-    .logo span { color: #e32636; }
-    nav { display: flex; gap: 24px; font-size: 14px; color: #ccc; }
-    nav a:hover { color: #e32636; }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .brand span { color: var(--red); }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: .9rem;
+      color: #ddd;
+    }
+
+    .nav-links a:hover { color: var(--red); }
+
     .hero {
+      padding: 105px 0 90px;
       text-align: center;
-      padding: 105px 20px 95px;
-      background: radial-gradient(ellipse at top, #421016 0%, #160b0d 42%, #0b0b0b 78%);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(227,38,54,.24), transparent 60%),
+        linear-gradient(180deg,#151010,var(--bg));
     }
-    .tag {
-      display: inline-block;
-      border: 1px solid #e32636;
-      color: #ff5967;
-      padding: 8px 14px;
-      border-radius: 30px;
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-bottom: 25px;
+
+    .eyebrow {
+      color: #ff6571;
+      font-size: .8rem;
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-transform: uppercase;
     }
-    h1 { font-size: clamp(42px, 8vw, 76px); font-weight: 900; }
-    h1 span { color: #e32636; }
+
+    .hero h1 {
+      margin: 18px 0;
+      font-size: clamp(2.5rem,8vw,5.5rem);
+      line-height: 1.05;
+      font-weight: 900;
+      letter-spacing: -3px;
+    }
+
+    .hero h1 span { color: var(--red); }
+
     .hero p {
-      max-width: 570px;
-      margin: 20px auto 30px;
-      color: #c3c3c3;
-      line-height: 1.7;
+      max-width: 620px;
+      margin: auto;
+      color: #c2c2c2;
+      font-size: 1.05rem;
     }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
     .button {
       display: inline-block;
-      background: #e32636;
-      color: white;
-      padding: 15px 25px;
+      padding: 13px 23px;
       border-radius: 7px;
       font-weight: bold;
       transition: .2s;
     }
-    .button:hover { background: #a31322; transform: translateY(-2px); }
-    section { padding: 75px 8%; }
-    .section-title { font-size: 30px; margin-bottom: 12px; }
-    .section-title span { color: #e32636; }
-    .section-intro { color: #999; margin-bottom: 30px; line-height: 1.6; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 18px;
+
+    .primary {
+      background: var(--red);
+      color: white;
     }
-    .card {
+
+    .secondary {
+      border: 1px solid #555;
       background: #171717;
-      border: 1px solid #292929;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.15);
+    }
+
+    section { padding: 75px 0; }
+
+    .heading { margin-bottom: 30px; }
+
+    .heading h2 {
+      font-size: clamp(1.8rem,5vw,2.5rem);
+      line-height: 1.2;
+    }
+
+    .heading p {
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .accent { color: var(--red); }
+
+    .live-section { background: #111; }
+
+    .live-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .player {
+      background: #000;
+      border: 1px solid #333;
       border-radius: 12px;
-      padding: 25px;
+      overflow: hidden;
+    }
+
+    .player iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16/9;
+      border: 0;
+    }
+
+    .live-info {
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid #303030;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .live-label {
+      color: #ff6875;
+      font-size: .78rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .live-info h3 {
+      font-size: 1.6rem;
+      margin: 12px 0;
+    }
+
+    .live-info p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 16px;
+    }
+
+    .platform {
+      display: block;
+      padding: 23px;
+      background: var(--surface);
+      border: 1px solid #303030;
+      border-radius: 10px;
       transition: .2s;
     }
-    .card:hover { border-color: #e32636; transform: translateY(-4px); }
-    .card .symbol { font-size: 30px; margin-bottom: 17px; }
-    .card h3 { margin-bottom: 10px; }
-    .card p { color: #aaa; font-size: 14px; line-height: 1.6; }
-    .card a { display: inline-block; color: #ff5967; margin-top: 18px; font-weight: bold; }
-    .community {
-      text-align: center;
-      background: linear-gradient(120deg, #260b10, #111);
-      border-top: 1px solid #40131a;
-      border-bottom: 1px solid #40131a;
+
+    .platform:hover {
+      border-color: var(--red);
+      transform: translateY(-4px);
     }
-    .community p {
-      color: #bbb;
-      max-width: 550px;
-      margin: 15px auto 25px;
-      line-height: 1.7;
+
+    .platform h3 {
+      font-size: 1.15rem;
+      margin-bottom: 5px;
     }
+
+    .platform p {
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .arrow {
+      display: block;
+      color: #ff6571;
+      margin-top: 16px;
+      font-weight: bold;
+    }
+
+    .clips { background: #111; }
+
+    .clips-panel {
+      padding: 35px;
+      border: 1px solid #303030;
+      border-radius: 12px;
+      background:
+        radial-gradient(circle at 100% 0%,rgba(227,38,54,.18),transparent 50%),
+        var(--surface);
+    }
+
+    .clips-panel p {
+      color: var(--muted);
+      margin: 10px 0 22px;
+    }
+
     footer {
+      padding: 35px 0;
+      border-top: 1px solid #292929;
       text-align: center;
-      padding: 30px 15px;
-      color: #777;
-      font-size: 12px;
-      line-height: 1.8;
+      color: var(--muted);
+      font-size: .85rem;
     }
-    footer strong { color: #e32636; }
-    @media (max-width: 600px) {
-      header { padding: 18px 5%; flex-direction: column; gap: 16px; }
-      nav { gap: 15px; font-size: 12px; }
-      section { padding: 55px 6%; }
-      .hero { padding: 80px 18px; }
+
+    footer strong { color: white; }
+
+    @media(max-width:760px) {
+      .nav {
+        padding: 16px 0;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: .82rem;
+      }
+
+      .hero { padding: 75px 0; }
+      .hero h1 { letter-spacing: -1.5px; }
+
+      .live-grid { grid-template-columns: 1fr; }
+      .platform-grid { grid-template-columns: repeat(2,1fr); }
+      section { padding: 55px 0; }
+    }
+
+    @media(max-width:420px) {
+      .platform-grid { grid-template-columns: 1fr; }
+      .clips-panel { padding: 24px; }
     }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">BLOQUINHO<span> HUB</span></div>
-    <nav>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio">BLOQUINHO <span>HUB</span></a>
+
+    <nav class="nav-links">
       <a href="#inicio">Início</a>
-      <a href="#redes">Redes</a>
-      <a href="#comunidade">Comunidade</a>
+      <a href="#lives">Lives</a>
+      <a href="#clipes">Clipes</a>
+      <a href="#redes">Redes sociais</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="tag">O UNIVERSO DO BLOQUINHO</div>
-      <h1>BEM-VINDO AO<br><span>BLOQUINHO HUB.</span></h1>
+<main>
+
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="eyebrow">O universo do Bloquinho TV</div>
+
+      <h1>BLOQUINHO <span>TV</span></h1>
+
       <p>
-        Um espaço para acompanhar conteúdos, transmissões,
-        novidades e tudo que acontece na comunidade do Bloquinho TV.
-      </p>
-      <a class="button" href="#redes">EXPLORAR O HUB</a>
-    </section>
-
-    <section id="redes">
-      <h2 class="section-title">Conecte-se com o <span>Bloquinho</span></h2>
-      <p class="section-intro">
-        Encontre os canais e acompanhe os conteúdos.
+        Lives, clipes, vídeos e comunidade.
+        Tudo sobre o Bloquinho em um só lugar.
       </p>
 
-      <div class="cards">
-        <article class="card">
-          <div class="symbol">🎮</div>
-          <h3>Twitch</h3>
-          <p>Acompanhe as transmissões ao vivo e participe do chat.</p>
-          <a href="#" target="_blank" rel="noopener">Acessar canal →</a>
-        </article>
+      <div class="actions">
+        <a class="button primary"
+           href="https://twitch.tv/bloquinhotv"
+           target="_blank" rel="noopener noreferrer">
+          Acompanhar na Twitch
+        </a>
 
-        <article class="card">
-          <div class="symbol">🎬</div>
-          <h3>TikTok</h3>
-          <p>Vídeos, cortes e momentos especiais da comunidade.</p>
-          <a href="https://www.tiktok.com/@bloquinhotv" target="_blank" rel="noopener">Acessar perfil →</a>
-        </article>
-
-        <article class="card">
-          <div class="symbol">📸</div>
-          <h3>Instagram</h3>
-          <p>Acompanhe publicações e novidades.</p>
-          <a href="#" target="_blank" rel="noopener">Acessar perfil →</a>
-        </article>
-
-        <article class="card">
-          <div class="symbol">𝕏</div>
-          <h3>X</h3>
-          <p>Confira atualizações e publicações.</p>
-          <a href="#" target="_blank" rel="noopener">Acessar perfil →</a>
-        </article>
+        <a class="button secondary"
+           href="https://kick.com/bloquinhotv"
+           target="_blank" rel="noopener noreferrer">
+          Assistir na Kick
+        </a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="community" id="comunidade">
-      <h2 class="section-title">Mais que conteúdo. <span>Uma comunidade.</span></h2>
-      <p>
-        Um ponto de encontro para quem acompanha as lives,
-        compartilha os melhores momentos e faz parte dessa história.
-      </p>
-      <a class="button" href="#inicio">VOLTAR AO INÍCIO</a>
-    </section>
-  </main>
+  <section class="live-section" id="lives">
+    <div class="container">
+      <div class="heading">
+        <h2>Área de <span class="accent">transmissões</span></h2>
+        <p>Acompanhe o canal do Bloquinho TV na Twitch.</p>
+      </div>
 
-  <footer>
-    <p><strong>BLOQUINHO HUB</strong> — Projeto independente feito por fã.</p>
-    <p>Não é um site oficial nem possui vínculo comercial com Bloquinho TV.</p>
-  </footer>
+      <div class="live-grid">
+        <div class="player">
+          <iframe
+            src="https://player.twitch.tv/?channel=bloquinhotv&parent=bloquinhohub.github.io"
+            allowfullscreen
+            title="Transmissão do Bloquinho TV na Twitch">
+          </iframe>
+        </div>
+
+        <div class="live-info">
+          <div class="live-label">BLOQUINHO TV</div>
+          <h3>Não perca as transmissões!</h3>
+          <p>
+            Entre no canal, acompanhe as lives e participe
+            da comunidade durante as transmissões.
+          </p>
+
+          <a class="button primary"
+             href="https://twitch.tv/bloquinhotv"
+             target="_blank" rel="noopener noreferrer">
+            Abrir canal da Twitch
+          </a>
+
+          <br>
+
+          <a class="button secondary"
+             href="https://kick.com/bloquinhotv"
+             target="_blank" rel="noopener noreferrer">
+            Acessar a Kick
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="clips" id="clipes">
+    <div class="container">
+      <div class="heading">
+        <h2>Clipes e <span class="accent">vídeos</span></h2>
+        <p>Confira os conteúdos publicados pelo Bloquinho.</p>
+      </div>
+
+      <div class="clips-panel">
+        <h3>Os melhores momentos estão nas redes!</h3>
+        <p>
+          Acesse os perfis do Bloquinho para encontrar clipes,
+          vídeos, novidades e outros conteúdos.
+        </p>
+
+        <div class="actions" style="justify-content:flex-start">
+          <a class="button primary"
+             href="https://www.tiktok.com/@bloquinhotv"
+             target="_blank" rel="noopener noreferrer">
+            Ver TikTok
+          </a>
+
+          <a class="button secondary"
+             href="https://youtube.com/@bloquinhotv"
+             target="_blank" rel="noopener noreferrer">
+            Ver YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="redes">
+    <div class="container">
+      <div class="heading">
+        <h2>Encontre o Bloquinho <span class="accent">online</span></h2>
+        <p>Todos os perfis em um só lugar.</p>
+      </div>
+
+      <div class="platform-grid">
+
+        <a class="platform" href="https://twitch.tv/bloquinhotv"
+           target="_blank" rel="noopener noreferrer">
+          <h3>Twitch</h3>
+          <p>Lives e transmissões.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+        <a class="platform" href="https://kick.com/bloquinhotv"
+           target="_blank" rel="noopener noreferrer">
+          <h3>Kick</h3>
+          <p>Acompanhe as lives.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+        <a class="platform"
+           href="https://www.tiktok.com/@bloquinhotv?_r=1&_t=ZS-9BnAlCJO9HW"
+           target="_blank" rel="noopener noreferrer">
+          <h3>TikTok</h3>
+          <p>Clipes e vídeos curtos.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+        <a class="platform"
+           href="https://www.instagram.com/bloquinhotv?hvrq=enlxdjAzZ3VyeGhz"
+           target="_blank" rel="noopener noreferrer">
+          <h3>Instagram</h3>
+          <p>Novidades e publicações.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+        <a class="platform"
+           href="https://youtube.com/@bloquinhotv?si=xZcH3q04MA-7oMut"
+           target="_blank" rel="noopener noreferrer">
+          <h3>YouTube</h3>
+          <p>Vídeos e conteúdos.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+        <a class="platform"
+           href="https://x.com/bloquinhotv?s=11"
+           target="_blank" rel="noopener noreferrer">
+          <h3>X</h3>
+          <p>Publicações e atualizações.</p>
+          <span class="arrow">Acessar perfil ↗</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>BLOQUINHO HUB</strong>
+    <p>Portal do Bloquinho TV</p>
+    <p>© 2026 Bloquinho Hub. Todos os direitos reservados.</p>
+  </div>
+</footer>
 
 </body>
 </html>
