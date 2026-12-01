@@ -1,0 +1,508 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museu do Bloquinho | Bloquinho Hub</title>
+
+<style>
+:root {
+  --red: #e32636;
+  --black: #090909;
+  --panel: #171717;
+  --white: #f5f5f5;
+  --gray: #aaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+  background: #101010;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+.back {
+  color: white;
+  text-decoration: none;
+  border: 1px solid #444;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px 65px;
+  background: radial-gradient(ellipse at top, #441016, #090909 70%);
+}
+
+.tag {
+  color: var(--red);
+  font-weight: bold;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 65px);
+  font-weight: 900;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  color: #ccc;
+  max-width: 600px;
+  margin: auto;
+}
+
+.period {
+  display: inline-block;
+  margin-top: 25px;
+  border: 1px solid #733039;
+  padding: 8px 20px;
+  border-radius: 30px;
+  color: #eee;
+  font-size: 13px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section {
+  padding: 55px 0;
+}
+
+.section-title {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.section-title span {
+  color: var(--red);
+}
+
+.subtitle {
+  color: var(--gray);
+  margin-bottom: 28px;
+}
+
+.highlights, .categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #292929;
+  border-radius: 12px;
+  padding: 22px;
+  transition: .2s;
+}
+
+.card:hover {
+  border-color: var(--red);
+  transform: translateY(-3px);
+}
+
+.card small {
+  color: var(--red);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.categories a {
+  text-decoration: none;
+  color: white;
+}
+
+.categories .card {
+  min-height: 125px;
+}
+
+.timeline {
+  border-left: 2px solid var(--red);
+  margin-left: 10px;
+  padding-left: 25px;
+}
+
+.event {
+  position: relative;
+  background: var(--panel);
+  border: 1px solid #292929;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 25px;
+  width: 12px;
+  height: 12px;
+  background: var(--red);
+  border-radius: 50%;
+}
+
+.event .date {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.event h3 {
+  margin: 5px 0;
+}
+
+.event p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.note {
+  background: #171717;
+  border-left: 3px solid var(--red);
+  padding: 17px;
+  color: #bbb;
+  font-size: 14px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid #292929;
+  padding: 30px 15px;
+  color: #888;
+  font-size: 13px;
+}
+
+footer strong {
+  color: var(--red);
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 17px 5%;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  .hero {
+    padding: 65px 18px 50px;
+  }
+  section {
+    padding: 40px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BLOQUINHO <span>HUB</span></div>
+  <a class="back" href="index.html">← Voltar ao início</a>
+</header>
+
+<div class="hero">
+  <div class="tag">BLOQUINHO HUB APRESENTA</div>
+  <h1>MUSEU DO <span>BLOQUINHO</span></h1>
+  <p>Uma história construída ao longo dos anos. Uma trajetória de lives, competições, encontros, projetos e momentos marcantes.</p>
+  <div class="period">2019 — 2026</div>
+</div>
+
+<main class="container">
+
+<section>
+  <h2 class="section-title">Destaques da <span>trajetória</span></h2>
+  <p class="subtitle">Alguns capítulos especiais da história de Bloquinho TV.</p>
+
+  <div class="highlights">
+    <div class="card">
+      <small>CONQUISTA</small>
+      <h3>Treasure Hunt 2026</h3>
+      <p>Campeão do torneio ao lado de LOUD Facada e Kaiki Pinecio.</p>
+    </div>
+
+    <div class="card">
+      <small>MARCO</small>
+      <h3>100 mil na Twitch</h3>
+      <p>Bloquinho alcança a marca de 100 mil seguidores em outubro de 2026.</p>
+    </div>
+
+    <div class="card">
+      <small>EVENTO</small>
+      <h3>Box dos Pros</h3>
+      <p>Evento de lutas entre jogadores de Fortnite organizado por Bloquinho.</p>
+    </div>
+
+    <div class="card">
+      <small>FASE MARCANTE</small>
+      <h3>Era GTA VI</h3>
+      <p>Lives explorando o jogo e uma sequência diária de conteúdos e easter eggs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="categorias">
+  <h2 class="section-title">Explore o <span>Museu</span></h2>
+  <p class="subtitle">Escolha uma seção para conhecer os registros.</p>
+
+  <div class="categories">
+    <a href="#linha-do-tempo"><div class="card"><h3>📅 Linha do tempo</h3><p>A trajetória de 2019 a 2026.</p></div></a>
+    <a href="#competicoes"><div class="card"><h3>🏆 Competições e conquistas</h3><p>Torneios, resultados e títulos.</p></div></a>
+    <a href="#eventos"><div class="card"><h3>🤝 Eventos e encontros</h3><p>Participações e interações especiais.</p></div></a>
+    <a href="#projetos"><div class="card"><h3>🎮 Projetos e iniciativas</h3><p>Mapas, eventos e criações.</p></div></a>
+    <a href="#momentos"><div class="card"><h3>⭐ Momentos marcantes</h3><p>Fases especiais e acontecimentos.</p></div></a>
+    <a href="#galeria"><div class="card"><h3>📸 Galeria</h3><p>Registros visuais da trajetória.</p></div></a>
+  </div>
+</section>
+
+<section id="linha-do-tempo">
+  <h2 class="section-title">Linha do <span>tempo</span></h2>
+  <p class="subtitle">Os principais registros organizados cronologicamente.</p>
+
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">9 DE JANEIRO DE 2019</div>
+      <h3>Criação da conta na Twitch</h3>
+      <p>Data de criação da conta de Bloquinho TV na plataforma Twitch.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2020 — 2022</div>
+      <h3>Conteúdos de Fortnite</h3>
+      <p>Período em que Bloquinho continuou produzindo conteúdos, principalmente relacionados a Fortnite, ainda que em menor quantidade e de maneira irregular.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2023</div>
+      <h3>Brasil Game Show</h3>
+      <p>Participação de Bloquinho TV na BGS 2023, com registros no palco e interação com o público.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2024</div>
+      <h3>Novos encontros e eventos</h3>
+      <p>Encontro com Taspio, entrada na W7M como criador de conteúdo, participação na Gamescom Latam e BGS, além da passagem pela CCXP24.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">24 DE ABRIL DE 2025</div>
+      <h3>Brasil x Argentina</h3>
+      <p>Confronto especial de Fortnite organizado por Bloquinho TV, que participou como treinador da equipe brasileira.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2025</div>
+      <h3>Box dos Pros</h3>
+      <p>Evento de lutas entre jogadores de Fortnite, organizado por Bloquinho com apoio da W7M. Realizado em 19 de julho de 2025.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2025</div>
+      <h3>Games of the Future</h3>
+      <p>Primeiro torneio competitivo da carreira de Bloquinho, disputado em dupla com Edson. A equipe terminou na 13ª colocação.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">6 E 7 DE SETEMBRO DE 2025</div>
+      <h3>FNCS Global Championship</h3>
+      <p>Viagem a Lyon, na França, para acompanhar o campeonato mundial de Fortnite.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2025</div>
+      <h3>Draft do Blocão</h3>
+      <p>Torneio de Fortnite em duplas organizado por Bloquinho, com participação da Pro Builders e premiação anunciada de R$ 20 mil.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">8 DE FEVEREIRO DE 2026</div>
+      <h3>Encontro com Zanella</h3>
+      <p>Encontro registrado na casa de Zanella, em Londrina, Paraná.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">12 DE JUNHO DE 2026</div>
+      <h3>Training Zone Wars</h3>
+      <p>Projeto de mapa de Fortnite desenvolvido em colaboração com Teuzz.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">12 DE AGOSTO DE 2026</div>
+      <h3>Ditador FC</h3>
+      <p>Entrada de Bloquinho como jogador oficial do Ditador FC, atuando como meio-campista.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">6 DE SETEMBRO DE 2026</div>
+      <h3>Pro-Am Creator Series</h3>
+      <p>Participação como criador de conteúdo e cobertura do evento em São Paulo.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">2026</div>
+      <h3>Campeão do Treasure Hunt Invitational</h3>
+      <p>Bloquinho, LOUD Facada e Kaiki Pinecio conquistam o primeiro lugar no torneio de trio.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">7 DE OUTUBRO DE 2026</div>
+      <h3>Interação com Clix</h3>
+      <p>Clix aparece na live de Bloquinho, presenteia inscrições, segue o canal e inicia contato por mensagem privada.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">12 DE OUTUBRO DE 2026</div>
+      <h3>100 mil seguidores na Twitch</h3>
+      <p>Bloquinho TV alcança a marca de 100 mil seguidores na plataforma.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">5 A 17 DE NOVEMBRO DE 2026</div>
+      <h3>Colaborações com a CazéTV</h3>
+      <p>Sequência de seis publicações colaborativas envolvendo Bloquinho TV e CazéTV.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">18 A 30 DE NOVEMBRO DE 2026</div>
+      <h3>A era GTA VI</h3>
+      <p>Início das transmissões de GTA VI, lives focadas na exploração e busca por easter eggs, além de publicações diárias de cortes e vídeos curtos.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="competicoes">
+  <h2 class="section-title">Competições e <span>conquistas</span></h2>
+  <p class="subtitle">Os torneios em que Bloquinho efetivamente competiu.</p>
+
+  <div class="highlights">
+    <div class="card">
+      <small>2025</small>
+      <h3>Games of the Future</h3>
+      <p>Dupla com Edson. 13º lugar na competição.</p>
+    </div>
+
+    <div class="card">
+      <small>2026</small>
+      <h3>Treasure Hunt Invitational Trio</h3>
+      <p>1º lugar, 188 pontos, seis partidas e duas vitórias. Premiação de US$ 4.100 para cada integrante.</p>
+    </div>
+  </div>
+
+  <div class="note">Eventos como FNCS Global Championship e Pro-Am Creator Series estão registrados na trajetória, mas não como competições disputadas por Bloquinho.</div>
+</section>
+
+<section id="eventos">
+  <h2 class="section-title">Eventos e <span>encontros</span></h2>
+  <p class="subtitle">Participações presenciais e interações especiais.</p>
+  <div class="note">Esta seção receberá os registros selecionados de Gamescom Latam 2024 e 2025, BGS 2023, 2024 e 2026, CCXP24, encontro com Taspio, encontro com Zanella e interação online com Clix.</div>
+</section>
+
+<section id="projetos">
+  <h2 class="section-title">Projetos e <span>iniciativas</span></h2>
+  <p class="subtitle">Criações, eventos e trabalhos relacionados a Bloquinho TV.</p>
+
+  <div class="highlights">
+    <div class="card">
+      <h3>Box dos Pros</h3>
+      <p>Evento de lutas entre jogadores de Fortnite, organizado por Bloquinho.</p>
+    </div>
+    <div class="card">
+      <h3>Draft do Blocão</h3>
+      <p>Torneio de Fortnite em duplas organizado por Bloquinho.</p>
+    </div>
+    <div class="card">
+      <h3>Bloquinho 1v1</h3>
+      <p>Mapa de Fortnite criado por Bloquinho. Código: 3915-8623-3124.</p>
+    </div>
+    <div class="card">
+      <h3>Training Zone Wars</h3>
+      <p>Projeto em colaboração com Teuzz. Código: 3198-9603-0958.</p>
+    </div>
+  </div>
+</section>
+
+<section id="momentos">
+  <h2 class="section-title">Momentos <span>marcantes</span></h2>
+  <p class="subtitle">Momentos que fazem parte da história do canal.</p>
+  <div class="highlights">
+    <div class="card">
+      <h3>A busca pelo token</h3>
+      <p>Mais de duas semanas de lives procurando um token no Fortnite.</p>
+    </div>
+    <div class="card">
+      <h3>Imitando Blackoutz</h3>
+      <p>Um dos momentos de humor registrados nas transmissões.</p>
+    </div>
+    <div class="card">
+      <h3>Era GTA VI</h3>
+      <p>Uma fase marcada pela exploração do jogo e pela busca por easter eggs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2 class="section-title">Galeria do <span>Museu</span></h2>
+  <p class="subtitle">Registros originais selecionados para documentar a trajetória.</p>
+  <div class="note">A galeria será preenchida com as fotos, prints, artes e vídeos reais que já foram selecionados durante a construção do Museu. Nenhuma imagem ilustrativa será usada no lugar desses registros.</div>
+</section>
+
+</main>
+
+<footer>
+  <strong>BLOQUINHO HUB</strong><br>
+  Museu do Bloquinho — Uma história construída ao longo dos anos.<br>
+  © 2026 Bloquinho Hub
+</footer>
+
+</body>
+</html>
