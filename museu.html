@@ -75,7 +75,8 @@ header {
   margin: 15px 0;
 }
 
-.hero h1 span {
+.hero h1 span,
+.section-title span {
   color: var(--red);
 }
 
@@ -110,16 +111,13 @@ section {
   margin-bottom: 10px;
 }
 
-.section-title span {
-  color: var(--red);
-}
-
 .subtitle {
   color: var(--gray);
   margin-bottom: 28px;
 }
 
-.highlights, .categories {
+.highlights,
+.categories {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 15px;
@@ -133,7 +131,8 @@ section {
   transition: .2s;
 }
 
-.card:hover {
+.card:hover,
+.gallery-card:hover {
   border-color: var(--red);
   transform: translateY(-3px);
 }
@@ -213,6 +212,48 @@ section {
   margin-top: 20px;
 }
 
+/* GALERIA REUTILIZÁVEL */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.gallery-card {
+  background: var(--panel);
+  border: 1px solid #292929;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .2s;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #080808;
+}
+
+.gallery-info {
+  padding: 17px;
+}
+
+.gallery-info small {
+  color: var(--red);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.gallery-info h3 {
+  margin: 7px 0;
+}
+
+.gallery-info p {
+  color: #bbb;
+  font-size: 14px;
+}
+
 footer {
   text-align: center;
   border-top: 1px solid #292929;
@@ -229,12 +270,15 @@ footer strong {
   header {
     padding: 17px 5%;
   }
+
   .logo {
     font-size: 18px;
   }
+
   .hero {
     padding: 65px 18px 50px;
   }
+
   section {
     padding: 40px 0;
   }
@@ -444,7 +488,7 @@ footer strong {
 <section id="eventos">
   <h2 class="section-title">Eventos e <span>encontros</span></h2>
   <p class="subtitle">Participações presenciais e interações especiais.</p>
-  <div class="note">Esta seção receberá os registros selecionados de Gamescom Latam 2024 e 2025, BGS 2023, 2024 e 2026, CCXP24, encontro com Taspio, encontro com Zanella e interação online com Clix.</div>
+  <div class="note">Os registros visuais dos eventos estão reunidos na galeria abaixo.</div>
 </section>
 
 <section id="projetos">
@@ -474,6 +518,7 @@ footer strong {
 <section id="momentos">
   <h2 class="section-title">Momentos <span>marcantes</span></h2>
   <p class="subtitle">Momentos que fazem parte da história do canal.</p>
+
   <div class="highlights">
     <div class="card">
       <h3>A busca pelo token</h3>
@@ -493,7 +538,29 @@ footer strong {
 <section id="galeria">
   <h2 class="section-title">Galeria do <span>Museu</span></h2>
   <p class="subtitle">Registros originais selecionados para documentar a trajetória.</p>
-  <div class="note">A galeria será preenchida com as fotos, prints, artes e vídeos reais que já foram selecionados durante a construção do Museu. Nenhuma imagem ilustrativa será usada no lugar desses registros.</div>
+
+  <div class="gallery-grid">
+
+    <!-- MODELO DE REGISTRO: copie este bloco para adicionar novas fotos -->
+    <article class="gallery-card">
+      <img
+        src="75B323B8-909C-448E-A453-FC45CEF65940.jpeg"
+        alt="Bloquinho TV durante a Brasil Game Show 2023"
+        loading="lazy"
+      >
+      <div class="gallery-info">
+        <small>BGS 2023</small>
+        <h3>Brasil Game Show 2023</h3>
+        <p>Bloquinho TV no palco da BGS 2023, em um momento de interação com o público e Fortnite.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="note">
+    A galeria será ampliada com os demais registros originais já selecionados para o Museu.
+    Nenhuma imagem ilustrativa será usada no lugar das fotos aprovadas.
+  </div>
 </section>
 
 </main>
