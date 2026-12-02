@@ -212,7 +212,6 @@ section {
   margin-top: 20px;
 }
 
-/* GALERIA REUTILIZÁVEL */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -227,12 +226,17 @@ section {
   transition: .2s;
 }
 
-.gallery-card img {
+.gallery-card img,
+.gallery-card video {
   display: block;
   width: 100%;
   height: auto;
   object-fit: contain;
   background: #080808;
+}
+
+.gallery-card video {
+  max-height: 420px;
 }
 
 .gallery-info {
@@ -315,13 +319,13 @@ footer strong {
 
     <div class="card">
       <small>MARCO</small>
-      <h3>100 mil na Twitch</h3>
-      <p>Bloquinho alcança a marca de 100 mil seguidores em outubro de 2026.</p>
+      <h3>100 mil no Instagram</h3>
+      <p>Bloquinho TV alcança 100 mil seguidores em 1º de dezembro de 2026.</p>
     </div>
 
     <div class="card">
       <small>EVENTO</small>
-      <h3>Box dos Pros</h3>
+      <h3>Boxe dos Prós</h3>
       <p>Evento de lutas entre jogadores de Fortnite organizado por Bloquinho.</p>
     </div>
 
@@ -344,6 +348,7 @@ footer strong {
     <a href="#projetos"><div class="card"><h3>🎮 Projetos e iniciativas</h3><p>Mapas, eventos e criações.</p></div></a>
     <a href="#momentos"><div class="card"><h3>⭐ Momentos marcantes</h3><p>Fases especiais e acontecimentos.</p></div></a>
     <a href="#galeria"><div class="card"><h3>📸 Galeria</h3><p>Registros visuais da trajetória.</p></div></a>
+    <a href="#videos"><div class="card"><h3>🎬 Vídeos</h3><p>Registros em vídeo de projetos e conquistas.</p></div></a>
   </div>
 </section>
 
@@ -378,15 +383,27 @@ footer strong {
     </div>
 
     <div class="event">
+      <div class="date">26 DE JULHO DE 2024</div>
+      <h3>Entrada na W7M</h3>
+      <p>Entrada de Bloquinho TV na W7M como criador de conteúdo.</p>
+    </div>
+
+    <div class="event">
       <div class="date">24 DE ABRIL DE 2025</div>
       <h3>Brasil x Argentina</h3>
       <p>Confronto especial de Fortnite organizado por Bloquinho TV, que participou como treinador da equipe brasileira.</p>
     </div>
 
     <div class="event">
-      <div class="date">2025</div>
-      <h3>Box dos Pros</h3>
-      <p>Evento de lutas entre jogadores de Fortnite, organizado por Bloquinho com apoio da W7M. Realizado em 19 de julho de 2025.</p>
+      <div class="date">JULHO DE 2025</div>
+      <h3>Saída da W7M</h3>
+      <p>Encerramento da passagem de Bloquinho TV pela W7M como criador de conteúdo.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">19 DE JULHO DE 2025</div>
+      <h3>Boxe dos Prós</h3>
+      <p>Evento de lutas entre jogadores de Fortnite, organizado por Bloquinho com apoio da W7M.</p>
     </div>
 
     <div class="event">
@@ -398,7 +415,7 @@ footer strong {
     <div class="event">
       <div class="date">6 E 7 DE SETEMBRO DE 2025</div>
       <h3>FNCS Global Championship</h3>
-      <p>Viagem a Lyon, na França, para acompanhar o campeonato mundial de Fortnite.</p>
+      <p>Viagem a Lyon, na França, para acompanhar o campeonato mundial de Fortnite como criador de conteúdo.</p>
     </div>
 
     <div class="event">
@@ -414,7 +431,7 @@ footer strong {
     </div>
 
     <div class="event">
-      <div class="date">12 DE JUNHO DE 2026</div>
+      <div class="date">2026</div>
       <h3>Training Zone Wars</h3>
       <p>Projeto de mapa de Fortnite desenvolvido em colaboração com Teuzz.</p>
     </div>
@@ -440,13 +457,13 @@ footer strong {
     <div class="event">
       <div class="date">7 DE OUTUBRO DE 2026</div>
       <h3>Interação com Clix</h3>
-      <p>Clix aparece na live de Bloquinho, presenteia inscrições, segue o canal e inicia contato por mensagem privada.</p>
+      <p>Clix aparece na live de Bloquinho, presenteia 20 inscrições, segue o canal e inicia contato por mensagem privada no X.</p>
     </div>
 
     <div class="event">
-      <div class="date">12 DE OUTUBRO DE 2026</div>
-      <h3>100 mil seguidores na Twitch</h3>
-      <p>Bloquinho TV alcança a marca de 100 mil seguidores na plataforma.</p>
+      <div class="date">9 DE OUTUBRO DE 2026</div>
+      <h3>Brasil Game Show 2026</h3>
+      <p>Participação de Bloquinho TV na BGS 2026.</p>
     </div>
 
     <div class="event">
@@ -456,9 +473,21 @@ footer strong {
     </div>
 
     <div class="event">
+      <div class="date">18 DE NOVEMBRO DE 2026</div>
+      <h3>Início da era GTA VI</h3>
+      <p>Bloquinho TV inicia suas transmissões de GTA VI, aproveitando a liberação antecipada do jogo na Nova Zelândia.</p>
+    </div>
+
+    <div class="event">
       <div class="date">18 A 30 DE NOVEMBRO DE 2026</div>
-      <h3>A era GTA VI</h3>
-      <p>Início das transmissões de GTA VI, lives focadas na exploração e busca por easter eggs, além de publicações diárias de cortes e vídeos curtos.</p>
+      <h3>Conteúdos diários de GTA VI</h3>
+      <p>Sequência de lives, descobertas, busca por easter eggs e publicações diárias de vídeos curtos.</p>
+    </div>
+
+    <div class="event">
+      <div class="date">1º DE DEZEMBRO DE 2026</div>
+      <h3>100 mil seguidores no Instagram</h3>
+      <p>Bloquinho TV alcança a marca de 100 mil seguidores no Instagram.</p>
     </div>
 
   </div>
@@ -488,7 +517,38 @@ footer strong {
 <section id="eventos">
   <h2 class="section-title">Eventos e <span>encontros</span></h2>
   <p class="subtitle">Participações presenciais e interações especiais.</p>
-  <div class="note">Os registros visuais dos eventos estão reunidos na galeria abaixo.</div>
+
+  <div class="highlights">
+    <div class="card">
+      <small>2024</small>
+      <h3>Encontro com Taspio</h3>
+      <p>Registro de um encontro em abril de 2024.</p>
+    </div>
+
+    <div class="card">
+      <small>2024</small>
+      <h3>Gamescom Latam</h3>
+      <p>Participação de Bloquinho na edição de 2024.</p>
+    </div>
+
+    <div class="card">
+      <small>2024</small>
+      <h3>CCXP24</h3>
+      <p>Encontro com LOUD Coringa durante o evento.</p>
+    </div>
+
+    <div class="card">
+      <small>2026</small>
+      <h3>Encontro com Zanella</h3>
+      <p>Registro do encontro em Londrina, em fevereiro de 2026.</p>
+    </div>
+
+    <div class="card">
+      <small>2026</small>
+      <h3>Interação com Clix</h3>
+      <p>Interação online durante uma transmissão na Twitch e contato pelo X.</p>
+    </div>
+  </div>
 </section>
 
 <section id="projetos">
@@ -497,7 +557,7 @@ footer strong {
 
   <div class="highlights">
     <div class="card">
-      <h3>Box dos Pros</h3>
+      <h3>Boxe dos Prós</h3>
       <p>Evento de lutas entre jogadores de Fortnite, organizado por Bloquinho.</p>
     </div>
     <div class="card">
@@ -532,6 +592,10 @@ footer strong {
       <h3>Era GTA VI</h3>
       <p>Uma fase marcada pela exploração do jogo e pela busca por easter eggs.</p>
     </div>
+    <div class="card">
+      <h3>100 mil no Instagram</h3>
+      <p>Uma marca especial alcançada em 1º de dezembro de 2026.</p>
+    </div>
   </div>
 </section>
 
@@ -541,13 +605,8 @@ footer strong {
 
   <div class="gallery-grid">
 
-    <!-- MODELO DE REGISTRO: copie este bloco para adicionar novas fotos -->
     <article class="gallery-card">
-      <img
-        src="75B323B8-909C-448E-A453-FC45CEF65940.jpeg"
-        alt="Bloquinho TV durante a Brasil Game Show 2023"
-        loading="lazy"
-      >
+      <img src="75B323B8-909C-448E-A453-FC45CEF65940.jpeg" alt="Bloquinho TV no palco da BGS 2023" loading="lazy">
       <div class="gallery-info">
         <small>BGS 2023</small>
         <h3>Brasil Game Show 2023</h3>
@@ -555,13 +614,279 @@ footer strong {
       </div>
     </article>
 
-  </div>
+    <article class="gallery-card">
+      <img src="502E2D0A-625F-432D-8B89-788CC58C9E0E.jpeg" alt="Material promocional do Meet and Greet na BGS 2023" loading="lazy">
+      <div class="gallery-info">
+        <small>BGS 2023</small>
+        <h3>Meet & Greet</h3>
+        <p>Material de divulgação da participação de Bloquinho TV no Meet & Greet da BGS 2023.</p>
+      </div>
+    </article>
 
-  <div class="note">
-    A galeria será ampliada com os demais registros originais já selecionados para o Museu.
-    Nenhuma imagem ilustrativa será usada no lugar das fotos aprovadas.
+    <article class="gallery-card">
+      <img src="IMG_2079.jpeg" alt="Bloquinho TV ao lado de Taspio" loading="lazy">
+      <div class="gallery-info">
+        <small>ABRIL DE 2024</small>
+        <h3>Encontro com Taspio</h3>
+        <p>Bloquinho TV ao lado de Taspio durante o encontro em abril de 2024.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2069.jpeg" alt="Registro de Bloquinho na Gamescom Latam 2024" loading="lazy">
+      <div class="gallery-info">
+        <small>GAMESCOM LATAM 2024</small>
+        <h3>Registro durante o evento</h3>
+        <p>Bloquinho TV registra um momento especial durante sua passagem pela Gamescom Latam 2024.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2066.jpeg" alt="Pavilhão da Gamescom Latam 2024" loading="lazy">
+      <div class="gallery-info">
+        <small>GAMESCOM LATAM 2024</small>
+        <h3>Registro do evento</h3>
+        <p>Registro geral da Gamescom Latam 2024, realizada no São Paulo Expo.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="C7157617-A8CD-436B-8965-0DDB1D1973CF.jpeg" alt="Bloquinho TV com Master" loading="lazy">
+      <div class="gallery-info">
+        <small>BGS 2024</small>
+        <h3>Bloquinho e Master</h3>
+        <p>Bloquinho TV e Master juntos durante a Brasil Game Show 2024.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2065.jpeg" alt="Bloquinho TV e LOUD Coringa na CCXP24" loading="lazy">
+      <div class="gallery-info">
+        <small>CCXP24</small>
+        <h3>Encontro com LOUD Coringa</h3>
+        <p>Um encontro inesperado na CCXP24: Bloquinho TV encontra LOUD Coringa e demonstra sua admiração pelo criador.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2067.jpeg" alt="Bloquinho TV na Gamescom Latam 2025" loading="lazy">
+      <div class="gallery-info">
+        <small>GAMESCOM LATAM 2025</small>
+        <h3>Participação no evento</h3>
+        <p>Bloquinho TV na Gamescom Latam 2025, durante sua participação como criador de conteúdo.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2074.jpeg" alt="Bloquinho e Edson no Games of the Future" loading="lazy">
+      <div class="gallery-info">
+        <small>GAMES OF THE FUTURE 2025</small>
+        <h3>Dupla com Edson</h3>
+        <p>Bloquinho e Edson representando sua dupla no Games of the Future 2025, em Abu Dhabi. A equipe terminou na 13ª colocação.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2108.jpeg" alt="Bloquinho na FNCS Global Championship 2025" loading="lazy">
+      <div class="gallery-info">
+        <small>FNCS GLOBAL 2025</small>
+        <h3>Viagem a Lyon, França</h3>
+        <p>Bloquinho TV durante a FNCS Global Championship 2025, em Lyon, na França. Registro da galeria oficial do Fortnite.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2104.jpeg" alt="Arte do confronto Brasil contra Argentina" loading="lazy">
+      <div class="gallery-info">
+        <small>24 DE ABRIL DE 2025</small>
+        <h3>Brasil x Argentina</h3>
+        <p>Confronto especial de Fortnite organizado por Bloquinho TV, com Bloquinho como treinador da seleção brasileira e Gorilão à frente da equipe argentina.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2103.jpeg" alt="Resultados do Draft do Blocão 2025" loading="lazy">
+      <div class="gallery-info">
+        <small>DRAFT DO BLOCÃO 2025</small>
+        <h3>Resultados do torneio</h3>
+        <p>Registro dos resultados e das premiações das duplas participantes do torneio organizado por Bloquinho.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2102.jpeg" alt="Cartaz do Boxe dos Prós 2025" loading="lazy">
+      <div class="gallery-info">
+        <small>19 DE JULHO DE 2025</small>
+        <h3>Boxe dos Prós</h3>
+        <p>Cartaz do evento de lutas entre jogadores de Fortnite, organizado por Bloquinho com apoio da W7M.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2077.jpeg" alt="Bloquinho TV com Zanella" loading="lazy">
+      <div class="gallery-info">
+        <small>8 DE FEVEREIRO DE 2026</small>
+        <h3>Encontro com Zanella</h3>
+        <p>Bloquinho TV ao lado de Zanella durante o encontro em Londrina, Paraná.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="6CF68338-2E77-4347-8775-C83C9C355708.jpeg" alt="Bloquinho no Pro-Am Creator Series 2026" loading="lazy">
+      <div class="gallery-info">
+        <small>PRO-AM CREATOR SERIES 2026</small>
+        <h3>Bastidores do evento</h3>
+        <p>Bloquinho TV nos bastidores do Fortnite Pro-Am Creator Series 2026, em São Paulo, no dia 6 de setembro.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2073.jpeg" alt="Bloquinho TV na BGS 2026" loading="lazy">
+      <div class="gallery-info">
+        <small>BGS 2026</small>
+        <h3>Brasil Game Show 2026</h3>
+        <p>Bloquinho TV durante sua passagem pela Brasil Game Show 2026, em 9 de outubro.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="B77AFA3E-49F4-4E51-8814-DC070E8C8242.png" alt="Arte dos campeões do Treasure Hunt Invitational 2026" loading="lazy">
+      <div class="gallery-info">
+        <small>CAMPEÃO — 2026</small>
+        <h3>Treasure Hunt Invitational</h3>
+        <p>Bloquinho TV, LOUD Facada e Kaiki Pinecio conquistam o título do torneio de trio. Premiação de US$ 4.100 para cada integrante.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2130.jpeg" alt="Bloquinho indicado ao Prêmio eSports Brasil 2025" loading="lazy">
+      <div class="gallery-info">
+        <small>PRÊMIO ESPORTS BRASIL 2025</small>
+        <h3>Indicação a Streamer Revelação</h3>
+        <p>Bloquinho TV entre os indicados à categoria Streamer Revelação. Chegou à primeira fase entre os oito mais votados, mas não avançou à etapa seguinte.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="temp_image_55D3424A-D67A-42B0-8D6F-4BBDC5F2DE36.jpeg" alt="Registro do Ditador FC" loading="lazy">
+      <div class="gallery-info">
+        <small>12 DE AGOSTO DE 2026</small>
+        <h3>Ditador FC</h3>
+        <p>Registro da entrada de Bloquinho TV como jogador oficial do Ditador FC, atuando como meio-campista.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="Logotipo pessoal quadrado com estilo simples e minimalista em amarelo e preto.png" alt="Registros das colaborações entre Bloquinho TV e CazéTV" loading="lazy">
+      <div class="gallery-info">
+        <small>5 A 17 DE NOVEMBRO DE 2026</small>
+        <h3>Colaborações com a CazéTV</h3>
+        <p>Publicação colaborativa de 10 de novembro, representando a sequência de seis colaborações entre Bloquinho TV e CazéTV, realizadas de 5 a 17 de novembro.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2092.jpeg" alt="Primeira transmissão de GTA VI de Bloquinho TV" loading="lazy">
+      <div class="gallery-info">
+        <small>18 DE NOVEMBRO DE 2026</small>
+        <h3>Estreia de GTA VI nas lives</h3>
+        <p>Em 18 de novembro de 2026, Bloquinho TV iniciou suas transmissões de GTA VI, aproveitando a liberação antecipada do jogo na Nova Zelândia.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2094.jpeg" alt="Colagem de vídeos e cortes de GTA VI" loading="lazy">
+      <div class="gallery-info">
+        <small>ERA GTA VI</small>
+        <h3>Descobertas e vídeos curtos</h3>
+        <p>Registro de vídeos sobre easter eggs, descobertas e momentos das lives de GTA VI, em uma fase de publicações diárias e crescimento nas redes.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2105.jpeg" alt="Capa do mapa Bloquinho 1v1" loading="lazy">
+      <div class="gallery-info">
+        <small>PROJETO FORTNITE</small>
+        <h3>Bloquinho 1v1</h3>
+        <p>Mapa criado por Bloquinho TV. Código da ilha: 3915-8623-3124.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2106.jpeg" alt="Capa do mapa Training Zone Wars" loading="lazy">
+      <div class="gallery-info">
+        <small>PROJETO FORTNITE</small>
+        <h3>Training Zone Wars</h3>
+        <p>Projeto desenvolvido em colaboração entre Bloquinho TV e Teuzz. Código da ilha: 3198-9603-0958.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2082.jpeg" alt="Registro da notificação de que Clix seguiu Bloquinho" loading="lazy">
+      <div class="gallery-info">
+        <small>7 DE OUTUBRO DE 2026</small>
+        <h3>Clix segue o canal</h3>
+        <p>Registro da notificação de que Clix começou a seguir o canal de Bloquinho na Twitch.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2081.jpeg" alt="Registro de Clix presenteando 20 inscrições" loading="lazy">
+      <div class="gallery-info">
+        <small>7 DE OUTUBRO DE 2026</small>
+        <h3>20 inscrições presenteadas</h3>
+        <p>Clix presenteia 20 inscrições durante a transmissão de Bloquinho TV. O contato também continuou por mensagem privada no X.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <img src="IMG_2064.jpeg" alt="Imagem de perfil de Bloquinho TV" loading="lazy">
+      <div class="gallery-info">
+        <small>IDENTIDADE DO CANAL</small>
+        <h3>Perfil de Bloquinho TV</h3>
+        <p>Registro da imagem de perfil utilizada para representar o canal.</p>
+      </div>
+    </article>
+
   </div>
 </section>
+
+<section id="videos">
+  <h2 class="section-title">Vídeos do <span>Museu</span></h2>
+  <p class="subtitle">Registros audiovisuais de momentos e projetos importantes.</p>
+
+  <div class="gallery-grid">
+
+    <article class="gallery-card">
+      <video controls preload="metadata" playsinline>
+        <source src="100k_bloquinho_comprimido.mov" type="video/quicktime">
+        Seu navegador não conseguiu reproduzir este vídeo.
+      </video>
+      <div class="gallery-info">
+        <small>MARCO ESPECIAL</small>
+        <h3>Comemoração dos 100 mil seguidores</h3>
+        <p>Vídeo comemorativo da marca de 100 mil seguidores de Bloquinho TV.</p>
+      </div>
+    </article>
+
+    <article class="gallery-card">
+      <video controls preload="metadata" playsinline>
+        <source src="training_zone_wars_comprimido.mp4" type="video/mp4">
+        Seu navegador não conseguiu reproduzir este vídeo.
+      </video>
+      <div class="gallery-info">
+        <small>PROJETO FORTNITE</small>
+        <h3>Apresentação do Training Zone Wars</h3>
+        <p>Bloquinho TV e Teuzz apresentam o projeto Training Zone Wars, mapa de Fortnite desenvolvido em colaboração.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="note">
+  O Museu reúne registros originais selecionados para documentar a trajetória de Bloquinho TV. As imagens e os vídeos são apresentados com suas respectivas descrições, sem substituir registros reais por imagens ilustrativas.
+</div>
 
 </main>
 
